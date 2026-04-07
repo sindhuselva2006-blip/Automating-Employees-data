@@ -1,0 +1,105 @@
+/* Background */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 85%;
+    margin: auto;
+    padding-top: 30px;
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+/* Glass Effect Box */
+.upload-box, .table-box {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 25px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+.upload-box:hover, .table-box:hover {
+    transform: scale(1.02);
+}
+
+/* Input */
+input[type="file"] {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: linear-gradient(to right, #43e97b, #38f9d7);
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+/* Table Header */
+th {
+    background: rgba(255,255,255,0.3);
+    color: white;
+    padding: 12px;
+}
+
+/* Table Data */
+td {
+    padding: 10px;
+    text-align: center;
+    background: rgba(255,255,255,0.1);
+}
+
+/* Hover Effect */
+tr:hover td {
+    background: rgba(255,255,255,0.25);
+    transition: 0.3s;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
